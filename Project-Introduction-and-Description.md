@@ -43,7 +43,7 @@ Various factors can cause a change to the scope of the program and various proje
 * Include a roundtable to identify scope changes at all program and project team meetings.
 * Assess the results of all deliverables reviews and approval cycles to determine if a scope change is required.
 
-# Scope Change
+## Scope Change
 The step below descript the scope change is conducted:
 * When the Team CHNF identifies a change of scope, a Scope Change will be assessed and be completed by the PM.
 * The PM will assign someone from the team to update the project schedule and review impact.
@@ -59,7 +59,7 @@ Requirements Management is a systematic approach to identifying, organizing, com
 Figure 1. Requirements Management Process
 ![image](https://github.com/UselessFodder/umgc_SIRS/assets/86683854/ae4a2066-3fdc-48d9-a05c-72fe71864f23)
 
-# Requirements Gathering
+## Requirements Gathering
 * Team CHNF will develop a simple application for University of Maryland Global Campus (UMGC) students. 
 * The application will allow users to add Gradable Assignments and discussions from a course (threshold).
 * The application will allow users to input grades received on completed assignments (threshold).
@@ -898,13 +898,13 @@ WBS | Task Name | Duration | Start | Finish
 
 </html>
 
-# Schedule Monitoring
+## Schedule Monitoring
 Schedule control will be accomplished using Trello and associated tools by the PM.
 
-# Monitoring and Reporting
+## Monitoring and Reporting
 Weekly reporting plans will be established to monitor and track resources and execution, and other relevant schedule elements.
 
-# Schedule Tools and Outputs
+## Schedule Tools and Outputs
 The Scheduling Tool, Trello, is used for all scheduling needs, Gantt Charts, progress reports, and resource reports, if required. 
 
 # Roles and Responsibilities
@@ -2560,7 +2560,7 @@ Final Project | May 7, 2024
 A Video Guide is available on YouTube: https://www.youtube.com/watch?v=oZyaS4Yy8DQ
 This Student Information Records System (SIRS) User Guide is intended to give users easy to follow instructions on how to build/install SIRS and operate the program’s various features. Note: This static Users Guide will be updated with every major release. For all minor releases and prerelease candidates, dynamic updates can be found at the SIRS Project GitHub wiki located at https://github.com/UselessFodder/umgc_SIRS/wiki 
 
-# User Guide Table of Contents:
+## User Guide Table of Contents:
 1. Installation
 2. User Interface
 3. SIRS Functions
@@ -2574,17 +2574,17 @@ This Student Information Records System (SIRS) User Guide is intended to give us
 5. Updates
 6. Glossary
 
-# Section 1: Installation
+## Section 1: Installation
 
-# Section 2: User Interface
+## Section 2: User Interface
 
-# Section 3: SIRS Functions
+## Section 3: SIRS Functions
 
-# Section 4: Acknowledgements
+## Section 4: Acknowledgements
 
-# Section 5: Updates
+## Section 5: Updates
 
-# Section 6: Glossary  
+## Section 6: Glossary  
 
 # References
 Institute, Project Management. (2013). A guide to the project management body of knowledge (pmbok guide), fifth edition. 
